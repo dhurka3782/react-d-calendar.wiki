@@ -1,6 +1,5 @@
 # React-D-Calendar
-
-A highly customizable, accessible, and responsive React calendar component for building modern date pickers with ease.
+Welcome to the documentation for `react-d-calendar`, a customizable, accessible, and responsive React calendar component.
 
 ## Features
 - Fully Customizable (tile, styles, themes)
@@ -10,10 +9,9 @@ A highly customizable, accessible, and responsive React calendar component for b
 - Multiple View Levels (Day, Month, Year, Decade)
 - Internationalization with Locale Support
 
-## Pages:
-- [[Installation]]
-- [[Usage]]
-- [[Props Reference]]
-- [[Customization]]
-- [[API Reference]]
-- [[Troubleshooting]]
+## Navigation
+- [Installation](#installation)
+- [Usage](#usage)
+- [Props](#props)
+- [Customization](#customization)
+- [Contributing](#contributing)
