@@ -1,17 +1,13 @@
-# React-D-Calendar
-Welcome to the documentation for `react-d-calendar`, a customizable, accessible, and responsive React calendar component.
+# Welcome to react-d-calendar Wiki
+This wiki provides detailed documentation for the react-d-calendar library, including setup guides, advanced customization, API reference, and troubleshooting.
 
-## Features
-- Fully Customizable (tile, styles, themes)
-- Single or Range Date Selection
-- Event Support with Custom Rendering
-- Keyboard Navigation & ARIA support
-- Multiple View Levels (Day, Month, Year, Decade)
-- Internationalization with Locale Support
-
-## Navigation
-- [Installation](#installation)
-- [Usage](#usage)
-- [Props](#props)
-- [Customization](#customization)
-- [Contributing](#contributing)
+## Table of Contents
+- [Getting Started](Getting-Started)
+- [Installation](Installation)
+- [Basic Usage](Basic-Usage)
+- [Advanced Customization](Advanced-Customization)
+- [API Reference](API-Reference)
+- [Tutorials](Tutorials)
+- [Accessibility](Accessibility)
+- [Troubleshooting](Troubleshooting)
+- [Contributing](Contributing)
