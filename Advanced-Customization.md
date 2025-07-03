@@ -1,15 +1,10 @@
 ### Advanced Customization
 
 #### Theming
-Customize the calendar with customTheme:
+#### Use the theme prop to switch between light, dark, or system-adaptive themes:
 ```jsx
-<Calendar
-  customTheme={{
-    'background-color': '#1a202c',
-    'text-color': '#e2e8f0',
-    'primary-color': '#63b3ed',
-  }}
-/>
+<Calendar theme="dark" />
+<Calendar theme="system" />
 ```
 #### Custom CSS
 Override styles with CSS variables or classes:
@@ -23,7 +18,7 @@ Override styles with CSS variables or classes:
 }
 ```
 #### Custom Rendering
-Custom Day Tiles
+Custom Day Tiles:
 ```jsx
 const tileContent = ({ date }) => (
   <span style={{ color: date.getDate() % 2 === 0 ? 'blue' : 'red' }}>
