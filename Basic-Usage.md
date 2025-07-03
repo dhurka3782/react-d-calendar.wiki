@@ -24,6 +24,24 @@ function App() {
 }
 ```
 
+Theme 
+```jsx
+import React from 'react';
+import { Calendar } from 'react-d-calendar';
+import 'react-d-calendar/dist/styles.css';
+
+function App() {
+  return (
+    <Calendar
+      theme="dark"
+      onDateSelect={(date) => console.log('Selected date:', date.toDateString())}
+    />
+  );
+}
+
+export default App;
+```
+
 With Events
 ```jsx
 import { Calendar } from 'react-d-calendar';
